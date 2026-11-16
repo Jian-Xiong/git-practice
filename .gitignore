@@ -1,0 +1,14 @@
+# 最高分存档（玩过之后自动生成）
+最高分.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 编辑器 / 系统垃圾
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
